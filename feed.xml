@@ -7,7 +7,7 @@
     <description>A daily ~10-minute briefing on the state of the art in building autonomous AI agents: memory, context engineering, skills, evals, sandboxing, user-data safety, harnesses, and more. Generated from a personal research wiki.</description>
     <language>en-us</language>
     <copyright>2026 Agent Builder Daily</copyright>
-    <lastBuildDate>Thu, 10 Dec 2026 14:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 14:00:00 +0000</lastBuildDate>
     <generator>agent-wiki scripts/build_feed.py</generator>
     <image><url>https://mulch-mgs.github.io/agent-pod-6031af8f/cover.jpg</url><title>Agent Builder Daily</title><link>https://mulch-mgs.github.io/agent-pod-6031af8f/</link></image>
     <itunes:image href="https://mulch-mgs.github.io/agent-pod-6031af8f/cover.jpg"/>
@@ -18,6 +18,53 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>AI at Work Ep. 36 - The Great Flattening</title>
+      <description><![CDATA[<p>Org redesign around AI: the pyramid squeezed from both ends. McKinsey and Pave's Dec 7 anatomy of AI-native firms (14% managers vs 17-23% at peers, senior-heavy teams, finance at 3% of headcount, sales stubbornly human), incumbents retrofitting the shape (Workday's ten layers and flat-headcount pledge, Comcast's billion-dollar-plus restructuring charge, Amazon's unaudited ratio, Bayer as the pre-AI control case), the chief AI officer gap (76% of CEOs claim one; the Fortune 500 census finds 24, and only 18% control investment), Moderna's HR-plus-IT merger, and PwC's evidence that entry-level jobs now demand senior skills.</p>
+<p><b>Highlights</b></p><ul>
+<li>The AI-native anatomy (McKinsey + Pave, Dec 7, 2026; 36 firms vs 1,293 tech / 404 cross-sector peers, Oct 2026 workforce data): managers 14% of headcount vs 17-23%, spans 1-2 wider, over half of ICs senior, engineering ~50% of the company, finance ~3% vs &gt;10%, support 3% and 41% support engineers, sales ~20% and concentrated in senior closers. Caveat: small, young, private sample.</li>
+<li>Workday (Dec 10): CEO Aneel Bhusri found up to 10 management layers between himself and R&amp;D engineers; September reorg, forward-deployed engineers moved into R&amp;D, growth to accelerate on flat headcount for years. Comcast: "most significant operating and cost transformation in our company's history," &gt;$1B Q4 charge, ~994 WARN jobs, Sierra/Cresta care agents, AI share of savings undisclosed.</li>
+<li>Amazon honest ledger: the Sep 2024 15% IC-to-manager ratio target was never given a published baseline, so it cannot be audited; 14k + 16k corporate cuts Jassy said were not really AI-driven; total headcount ~1.64M and rising. Bayer control case: layers halved, management cut two-thirds, EUR 2B savings target — started 2023, before AI was the reason.</li>
+<li>Chief AI officer gap: IBM's CEO study says 76% have one (26% a year ago); the September Fortune 500 census finds 24 enterprise-wide titles (54 fused), only Meta in the top 20. IBM's 1,667 CAIOs: 18% control AI investment; 35% report to the CEO. Marsh split workforce vs AI leadership this week; Moderna merged HR and IT under Tracey Franklin to plan the work, then the human/AI mix.</li>
+<li>The bottom rung: PwC's 2026 AI Jobs Barometer (1B+ ads) — AI-exposed entry roles 7x more likely to demand senior skills, seniorised openings +35% since 2019 vs -10% for others, 62% AI wage premium. FDE openings up 4.6x; Shopify's AI review question was never scored; Meta dropped token counts. Usage metrics get gamed — judge the work.</li>
+</ul>
+<p><b>Sources</b></p><ul>
+<li>McKinsey + Pave, Fit for the race: The anatomy of an AI-native organization (Dec 7, 2026): https://www.mckinsey.com/capabilities/people-and-organization/our-insights/fit-for-the-race-the-anatomy-of-an-ai-native-organization</li>
+<li>Workday flat headcount (Dec 10, 2026): https://erpnews.com/workday-ai-growth-flat-headcount/</li>
+<li>Comcast transformation and WARN filings: https://www.leadwithai.co/ai-strategy/comcast and https://ejectseat.io/insights/comcast-layoffs-december-2026</li>
+<li>Amazon delayering ledger: https://zandigital.in/amazon-manager-ratio-delayering-ledger</li>
+<li>Bayer Dynamic Shared Ownership: https://www.pmi.org/es-es/learning/thought-leadership/building-bayer-for-the-future</li>
+<li>Fortune 500 chief AI officer census (Sep 2026): https://professionlens.com/research/fortune-500-chief-ai-officer-census</li>
+<li>PwC 2026 Global AI Jobs Barometer: https://www.pwc.com/gx/en/news-room/press-releases/2026/pwc-2026-ai-jobs-barometer.html</li>
+</ul>]]></description>
+      <content:encoded><![CDATA[<p>Org redesign around AI: the pyramid squeezed from both ends. McKinsey and Pave's Dec 7 anatomy of AI-native firms (14% managers vs 17-23% at peers, senior-heavy teams, finance at 3% of headcount, sales stubbornly human), incumbents retrofitting the shape (Workday's ten layers and flat-headcount pledge, Comcast's billion-dollar-plus restructuring charge, Amazon's unaudited ratio, Bayer as the pre-AI control case), the chief AI officer gap (76% of CEOs claim one; the Fortune 500 census finds 24, and only 18% control investment), Moderna's HR-plus-IT merger, and PwC's evidence that entry-level jobs now demand senior skills.</p>
+<p><b>Highlights</b></p><ul>
+<li>The AI-native anatomy (McKinsey + Pave, Dec 7, 2026; 36 firms vs 1,293 tech / 404 cross-sector peers, Oct 2026 workforce data): managers 14% of headcount vs 17-23%, spans 1-2 wider, over half of ICs senior, engineering ~50% of the company, finance ~3% vs &gt;10%, support 3% and 41% support engineers, sales ~20% and concentrated in senior closers. Caveat: small, young, private sample.</li>
+<li>Workday (Dec 10): CEO Aneel Bhusri found up to 10 management layers between himself and R&amp;D engineers; September reorg, forward-deployed engineers moved into R&amp;D, growth to accelerate on flat headcount for years. Comcast: "most significant operating and cost transformation in our company's history," &gt;$1B Q4 charge, ~994 WARN jobs, Sierra/Cresta care agents, AI share of savings undisclosed.</li>
+<li>Amazon honest ledger: the Sep 2024 15% IC-to-manager ratio target was never given a published baseline, so it cannot be audited; 14k + 16k corporate cuts Jassy said were not really AI-driven; total headcount ~1.64M and rising. Bayer control case: layers halved, management cut two-thirds, EUR 2B savings target — started 2023, before AI was the reason.</li>
+<li>Chief AI officer gap: IBM's CEO study says 76% have one (26% a year ago); the September Fortune 500 census finds 24 enterprise-wide titles (54 fused), only Meta in the top 20. IBM's 1,667 CAIOs: 18% control AI investment; 35% report to the CEO. Marsh split workforce vs AI leadership this week; Moderna merged HR and IT under Tracey Franklin to plan the work, then the human/AI mix.</li>
+<li>The bottom rung: PwC's 2026 AI Jobs Barometer (1B+ ads) — AI-exposed entry roles 7x more likely to demand senior skills, seniorised openings +35% since 2019 vs -10% for others, 62% AI wage premium. FDE openings up 4.6x; Shopify's AI review question was never scored; Meta dropped token counts. Usage metrics get gamed — judge the work.</li>
+</ul>
+<p><b>Sources</b></p><ul>
+<li>McKinsey + Pave, Fit for the race: The anatomy of an AI-native organization (Dec 7, 2026): https://www.mckinsey.com/capabilities/people-and-organization/our-insights/fit-for-the-race-the-anatomy-of-an-ai-native-organization</li>
+<li>Workday flat headcount (Dec 10, 2026): https://erpnews.com/workday-ai-growth-flat-headcount/</li>
+<li>Comcast transformation and WARN filings: https://www.leadwithai.co/ai-strategy/comcast and https://ejectseat.io/insights/comcast-layoffs-december-2026</li>
+<li>Amazon delayering ledger: https://zandigital.in/amazon-manager-ratio-delayering-ledger</li>
+<li>Bayer Dynamic Shared Ownership: https://www.pmi.org/es-es/learning/thought-leadership/building-bayer-for-the-future</li>
+<li>Fortune 500 chief AI officer census (Sep 2026): https://professionlens.com/research/fortune-500-chief-ai-officer-census</li>
+<li>PwC 2026 Global AI Jobs Barometer: https://www.pwc.com/gx/en/news-room/press-releases/2026/pwc-2026-ai-jobs-barometer.html</li>
+</ul>]]></content:encoded>
+      <itunes:summary>Org redesign around AI: the pyramid squeezed from both ends. McKinsey and Pave&#x27;s Dec 7 anatomy of AI-native firms (14% managers vs 17-23% at peers, senior-heavy teams, finance at 3% of headcount, sales stubbornly human), incumbents retrofitting the shape (Workday&#x27;s ten layers and flat-headcount pledge, Comcast&#x27;s billion-dollar-plus restructuring charge, Amazon&#x27;s unaudited ratio, Bayer as the pre-AI control case), the chief AI officer gap (76% of CEOs claim one; the Fortune 500 census finds 24, and only 18% control investment), Moderna&#x27;s HR-plus-IT merger, and PwC&#x27;s evidence that entry-level jobs now demand senior skills.</itunes:summary>
+      <pubDate>Sat, 12 Dec 2026 14:00:00 +0000</pubDate>
+      <guid isPermaLink="false">ai-at-work-2026-12-12</guid>
+      <link>https://mulch-mgs.github.io/agent-pod-6031af8f/#2026-12-12</link>
+      <enclosure url="https://github.com/mulch-mgs/agent-pod-6031af8f/releases/download/2026-12-12/ai-at-work-2026-12-12.mp3" length="16765950" type="audio/mpeg"/>
+      <itunes:duration>00:17:26</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>36</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://mulch-mgs.github.io/agent-pod-6031af8f/cover.jpg"/>
+    </item>
     <item>
       <title>Agent Builder Ep. 35 - Build Log Ten: The Quiet Failure</title>
       <description><![CDATA[<p>Build log ten: operating the capstone agent after launch. The dangerous production failure is not the crash, it is the quiet one — fluent output, green dashboards, defaults swallowing errors. The four kinds of drift (provider, input, tool/data, and self-inflicted), the December 9 structured-output postmortem where 7.1% of cards silently zeroed, Wei Wu's fail-plausible taxonomy, pin-versus-alias model management with tomorrow's GPT-5 shutdown on the deprecation calendar, and the first-incident runbook that leaves behind a regression case and a sabotage-validated detector.</p>
