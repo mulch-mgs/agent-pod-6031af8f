@@ -7,7 +7,7 @@
     <description>A daily ~10-minute briefing on the state of the art in building autonomous AI agents: memory, context engineering, skills, evals, sandboxing, user-data safety, harnesses, and more. Generated from a personal research wiki.</description>
     <language>en-us</language>
     <copyright>2026 Agent Builder Daily</copyright>
-    <lastBuildDate>Mon, 14 Dec 2026 14:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 14:00:00 +0000</lastBuildDate>
     <generator>agent-wiki scripts/build_feed.py</generator>
     <image><url>https://mulch-mgs.github.io/agent-pod-6031af8f/cover.jpg</url><title>Agent Builder Daily</title><link>https://mulch-mgs.github.io/agent-pod-6031af8f/</link></image>
     <itunes:image href="https://mulch-mgs.github.io/agent-pod-6031af8f/cover.jpg"/>
@@ -18,6 +18,55 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>AI at Work Ep. 38 - The Year-End Ledger</title>
+      <description><![CDATA[<p>The year-end ledger: which of 2026's big enterprise AI claims survived. The MIT NANDA 95% pilot-failure stat debunked as arithmetic but vindicated as a warning (McKinsey: 37% see any EBIT impact, ~6% high performers; PwC: 56% of CEOs saw neither revenue nor cost benefit; Deloitte: 28% report revenue gains, up from 20%). Gartner's 40%-of-enterprise-apps agents forecast scored (56% of the top 50 ship an acting agent, 26% generally available, only ~17% of orgs deployed). Metric migration: Salesforce dropped Agentforce ARR, Microsoft dropped Copilot seat counts, then leaked 80M weekly users. Challenger's November AI-cited cuts (20,992, 28%) versus the OECD employer survey (AI a major cut reason at ~1% of adopters). What cleanly worked: support with a human backstop, coding agents, clinical scribes.</p>
+<p><b>Highlights</b></p><ul>
+<li>The 95% claim: Rob Wiblin's Feb 2026 rereading showed MIT NANDA counted the ~80% of orgs that never ran a custom pilot as failures (52 interviews, 153 survey responses). But McKinsey 2026 (1,719 execs): 80% individual productivity gains, only 37% any EBIT impact (flat YoY), ~6% high performers (flat). PwC (4,454 CEOs): 56% neither revenue nor cost benefit, 12% both. Deloitte Oct 29 (3,500 leaders): 28% revenue gains, up from 20% in January; 60% redesigned jobs around AI.</li>
+<li>Expectations vs outcome: BCG AI Radar (Jan 15, 2026; 640 CEOs) — companies planned to double AI spend to ~1.7% of revenue, 90% of CEOs believed agents would produce measurable returns in 2026, 94% would keep investing even without payoff.</li>
+<li>Gartner scored: the Aug 2025 forecast of task-specific agents in 40% of enterprise apps by end-2026. November scoring of 50 leading apps: 96% market an agent, 56% ship one that acts, 26% ship one called generally available; only ~17% of organizations have deployed agents. Due in 2027: >40% of agentic projects canceled, 40% of enterprises demoting autonomous agents over governance.</li>
+<li>Metric migration: Salesforce stopped reporting Agentforce ARR (was >$1.5B) on Dec 2, switching to 7.2B Agentic Work Units. Microsoft stopped reporting Copilot paid seats (15M to 20M to 30M+, then silence Oct 28); Dec 15 internal claim of 80M+ weekly commercial users blends free and paid, vs ~6.5% paid penetration of the 450M+ M365 base. Unaudited, Microsoft declined comment.</li>
+<li>Jobs split: Challenger November 2026 — AI cited for 20,992 of 75,321 announced cuts (28%, from 1,265 in October); 142,393 YTD (~21%, +160% YoY); consumer products and insurers lead, P&G and Allstate named. OECD Dec 1 (8,000+ employers): 11% of AI adopters cut headcount, AI a major reason for 9% of those (~1% of adopters); 39% increased headcount; early-career hit hardest (47%); hiring freezes (38%) over layoffs (28%).</li>
+<li>What survived: Klarna support (FY2025 filing: 80% of chats, >850 FTE equivalent, ~$59M saved, human backstop restored; revenue per employee $1.24M); coding (GitHub Octoverse: >40% of September PRs agent-started); ambient scribes (peer-reviewed burnout 51.9% to 38.8%; AMA: 81% of physicians use AI). Winners redesign workflows first (~75% of high performers vs ~25% of others).</li>
+</ul>
+<p><b>Sources</b></p><ul>
+<li><a href="https://www.challengergray.com/wp-content/uploads/2026/12/Challenger-Report-November-2026.pdf">Challenger Report November 2026</a></li>
+<li><a href="https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en/full-report.html">OECD: The employment impact of AI (Dec 1, 2026)</a></li>
+<li><a href="https://coffeecupai.com/blog/95-ai-failure-stat-one-year-later-junk/">MIT 95% claim revisited</a></li>
+<li><a href="https://www.bcg.com/press/15january2026-as-ai-investments-surge-ceos-take-lead">BCG AI Radar 2026</a></li>
+<li><a href="https://www.wcia.com/business/press-releases/cision/20261029NY84138/enterprise-ai-enters-an-roi-reckoning-more-use-uneven-value-reveals-deloitte-survey/">Deloitte State of AI in the Enterprise, Oct 2026</a></li>
+<li><a href="https://zandigital.in/gartner-40-percent-agents-scored">Gartner 40% agents forecast scored</a></li>
+<li><a href="https://www.pymnts.com/news/artificial-intelligence/2026/microsoft-doubles-commercial-copilot-users-as-enterprise-ai-battle-heats-up/">Microsoft Copilot 80M weekly users (Bloomberg via PYMNTS)</a></li>
+</ul>]]></description>
+      <content:encoded><![CDATA[<p>The year-end ledger: which of 2026's big enterprise AI claims survived. The MIT NANDA 95% pilot-failure stat debunked as arithmetic but vindicated as a warning (McKinsey: 37% see any EBIT impact, ~6% high performers; PwC: 56% of CEOs saw neither revenue nor cost benefit; Deloitte: 28% report revenue gains, up from 20%). Gartner's 40%-of-enterprise-apps agents forecast scored (56% of the top 50 ship an acting agent, 26% generally available, only ~17% of orgs deployed). Metric migration: Salesforce dropped Agentforce ARR, Microsoft dropped Copilot seat counts, then leaked 80M weekly users. Challenger's November AI-cited cuts (20,992, 28%) versus the OECD employer survey (AI a major cut reason at ~1% of adopters). What cleanly worked: support with a human backstop, coding agents, clinical scribes.</p>
+<p><b>Highlights</b></p><ul>
+<li>The 95% claim: Rob Wiblin's Feb 2026 rereading showed MIT NANDA counted the ~80% of orgs that never ran a custom pilot as failures (52 interviews, 153 survey responses). But McKinsey 2026 (1,719 execs): 80% individual productivity gains, only 37% any EBIT impact (flat YoY), ~6% high performers (flat). PwC (4,454 CEOs): 56% neither revenue nor cost benefit, 12% both. Deloitte Oct 29 (3,500 leaders): 28% revenue gains, up from 20% in January; 60% redesigned jobs around AI.</li>
+<li>Expectations vs outcome: BCG AI Radar (Jan 15, 2026; 640 CEOs) — companies planned to double AI spend to ~1.7% of revenue, 90% of CEOs believed agents would produce measurable returns in 2026, 94% would keep investing even without payoff.</li>
+<li>Gartner scored: the Aug 2025 forecast of task-specific agents in 40% of enterprise apps by end-2026. November scoring of 50 leading apps: 96% market an agent, 56% ship one that acts, 26% ship one called generally available; only ~17% of organizations have deployed agents. Due in 2027: >40% of agentic projects canceled, 40% of enterprises demoting autonomous agents over governance.</li>
+<li>Metric migration: Salesforce stopped reporting Agentforce ARR (was >$1.5B) on Dec 2, switching to 7.2B Agentic Work Units. Microsoft stopped reporting Copilot paid seats (15M to 20M to 30M+, then silence Oct 28); Dec 15 internal claim of 80M+ weekly commercial users blends free and paid, vs ~6.5% paid penetration of the 450M+ M365 base. Unaudited, Microsoft declined comment.</li>
+<li>Jobs split: Challenger November 2026 — AI cited for 20,992 of 75,321 announced cuts (28%, from 1,265 in October); 142,393 YTD (~21%, +160% YoY); consumer products and insurers lead, P&G and Allstate named. OECD Dec 1 (8,000+ employers): 11% of AI adopters cut headcount, AI a major reason for 9% of those (~1% of adopters); 39% increased headcount; early-career hit hardest (47%); hiring freezes (38%) over layoffs (28%).</li>
+<li>What survived: Klarna support (FY2025 filing: 80% of chats, >850 FTE equivalent, ~$59M saved, human backstop restored; revenue per employee $1.24M); coding (GitHub Octoverse: >40% of September PRs agent-started); ambient scribes (peer-reviewed burnout 51.9% to 38.8%; AMA: 81% of physicians use AI). Winners redesign workflows first (~75% of high performers vs ~25% of others).</li>
+</ul>
+<p><b>Sources</b></p><ul>
+<li><a href="https://www.challengergray.com/wp-content/uploads/2026/12/Challenger-Report-November-2026.pdf">Challenger Report November 2026</a></li>
+<li><a href="https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en/full-report.html">OECD: The employment impact of AI (Dec 1, 2026)</a></li>
+<li><a href="https://coffeecupai.com/blog/95-ai-failure-stat-one-year-later-junk/">MIT 95% claim revisited</a></li>
+<li><a href="https://www.bcg.com/press/15january2026-as-ai-investments-surge-ceos-take-lead">BCG AI Radar 2026</a></li>
+<li><a href="https://www.wcia.com/business/press-releases/cision/20261029NY84138/enterprise-ai-enters-an-roi-reckoning-more-use-uneven-value-reveals-deloitte-survey/">Deloitte State of AI in the Enterprise, Oct 2026</a></li>
+<li><a href="https://zandigital.in/gartner-40-percent-agents-scored">Gartner 40% agents forecast scored</a></li>
+<li><a href="https://www.pymnts.com/news/artificial-intelligence/2026/microsoft-doubles-commercial-copilot-users-as-enterprise-ai-battle-heats-up/">Microsoft Copilot 80M weekly users (Bloomberg via PYMNTS)</a></li>
+</ul>]]></content:encoded>
+      <itunes:summary>The year-end ledger: which of 2026&#x27;s big enterprise AI claims survived. The MIT NANDA 95% pilot-failure stat debunked as arithmetic but vindicated as a warning (McKinsey: 37% see any EBIT impact, ~6% high performers; PwC: 56% of CEOs saw neither revenue nor cost benefit; Deloitte: 28% report revenue gains, up from 20%). Gartner&#x27;s 40%-of-enterprise-apps agents forecast scored (56% of the top 50 ship an acting agent, 26% generally available, only ~17% of orgs deployed). Metric migration: Salesforce dropped Agentforce ARR, Microsoft dropped Copilot seat counts, then leaked 80M weekly users. Challenger&#x27;s November AI-cited cuts (20,992, 28%) versus the OECD employer survey (AI a major cut reason at ~1% of adopters). What cleanly worked: support with a human backstop, coding agents, clinical scribes.</itunes:summary>
+      <pubDate>Wed, 16 Dec 2026 14:00:00 +0000</pubDate>
+      <guid isPermaLink="false">ai-at-work-2026-12-16</guid>
+      <link>https://mulch-mgs.github.io/agent-pod-6031af8f/#2026-12-16</link>
+      <enclosure url="https://github.com/mulch-mgs/agent-pod-6031af8f/releases/download/2026-12-16/ai-at-work-2026-12-16.mp3" length="14789348" type="audio/mpeg"/>
+      <itunes:duration>00:15:23</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>38</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://mulch-mgs.github.io/agent-pod-6031af8f/cover.jpg"/>
+    </item>
     <item>
       <title>Agent Builder Ep. 37 - Build Log Eleven: The Second Job</title>
       <description><![CDATA[<p>Build log eleven: expanding the capstone agent to a second action class as a new launch, not a feature flag. Trust does not transfer between action classes, adding a capability rewrites the decisions around the old ones, and scope has five dimensions — action, population, channel, duration, autonomy — that you change one at a time. OpenAI's December 11 GPT-6.3 Astra persistent mode is the cautionary tale; the capstone's second job is replacement shipments, bounded by a claim ledger that makes the refund-or-replacement double-dip impossible by state, not by policy.</p>
