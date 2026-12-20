@@ -7,7 +7,7 @@
     <description>A daily ~10-minute briefing on the state of the art in building autonomous AI agents: memory, context engineering, skills, evals, sandboxing, user-data safety, harnesses, and more. Generated from a personal research wiki.</description>
     <language>en-us</language>
     <copyright>2026 Agent Builder Daily</copyright>
-    <lastBuildDate>Fri, 18 Dec 2026 14:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 14:00:00 +0000</lastBuildDate>
     <generator>agent-wiki scripts/build_feed.py</generator>
     <image><url>https://mulch-mgs.github.io/agent-pod-6031af8f/cover.jpg</url><title>Agent Builder Daily</title><link>https://mulch-mgs.github.io/agent-pod-6031af8f/</link></image>
     <itunes:image href="https://mulch-mgs.github.io/agent-pod-6031af8f/cover.jpg"/>
@@ -18,6 +18,55 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>AI at Work Ep. 40 - The 2027 Budget Test</title>
+      <description><![CDATA[<p>The 2027 budget test: AI spending rises at 92 to 96 percent of organizations (Wipro, Grant Thornton, Gartner), but inside flat total budgets — Gartner CIOs project IT budgets up just 3.7 percent while agentic AI funding rises 31.8 percent, and BCG puts AI spend at 3.3 percent of revenue with over 80 percent outside IT. The money aims first at security (45 percent), data (33 percent) and revenue, is funded by SG&A headcount and cost cuts at 54 percent of enterprises, and is judged on a twelve-month payback clock by more than half, while only 29 percent consistently measure ROI. Accenture and ABM earnings show the transfer made visible.</p>
+<p><b>Highlights</b></p><ul>
+<li>Spending rises everywhere: Wipro (Dec 15, 1,241 leaders) 96% raise 2027 AI spend, 48% by 10-25% and 27% by 26-50%; Grant Thornton (227 US finance leaders) 84% up, 48% significant; Gartner finance (150 execs) 92% expanding, +15-16% average. All self-reported surveys.</li>
+<li>The squeeze: Gartner 2027 CIO survey (2,002 CIOs) IT budgets +3.7% average vs agentic AI funding +31.8%; 58% pressure for AI savings vs 51% expect total cost of ownership to rise; only 13% significant or transformational value. BCG: AI spend doubled to 3.3% of revenue, >80% outside the IT budget.</li>
+<li>Where it goes (Grant Thornton): cybersecurity/privacy controls 45% top priority, data infrastructure 33%, productivity tools 28%, customer-facing AI 26%, governance 25%; first dollar cost elimination, second revenue growth (Mike Desmond). Training costs up for 52%, a six-year high.</li>
+<li>How it is funded (Gartner, Nov 30): 54% fund 2027 AI increases through SG&A headcount and cost reductions, 46% net-new budget; 70% expect SG&A reductions, 41% overall cuts vs 43% increase headcount. Nauman Abbasi warns cutting before workflows mature loses institutional knowledge.</li>
+<li>Payback and measurement gap: 88% demand full ROI within two years, 55% within twelve months; 47% exceeded 2026 AI budgets, 67% hold 1-10% contingency. Grant Thornton: only 29% consistently measure vs business case/KPI/ROI. Wipro: 13% returns below expectations, 15% unmeasured, only 25% end-to-end process change.</li>
+<li>Companies: Accenture Q1 FY27 (Dec 17) revenue $19.44B +5% local currency, bookings $21.45B with 32 bookings of $100M+, discretionary spend flat, cybersecurity ~$12B, Trust and Safety >$1B unit hit by client automation. ABM (Dec 16): ~$25M FY27 AI/robotics weighted to a labor-management tool vs ~$30M ERP, savings late FY27 into FY28.</li>
+</ul>
+<p><b>Sources</b></p><ul>
+<li><a href="https://www.peoplematters.in/news/ai-and-emerging-tech/enterprises-to-raise-ai-spending-in-2027-even-as-returns-remain-uneven-wipro-survey-53970">Wipro AI Proof Research (Dec 15, 2026)</a></li>
+<li><a href="https://www.grantthornton.com/insights/survey-reports/cfo-survey/2026/profit-forecast-soars-as-cfos-look-ahead-to-2027.html">Grant Thornton Q4 CFO survey: profit forecast soars as CFOs prepare for 2027</a></li>
+<li><a href="https://www.gartner.com/en/newsroom/press-releases/2026-11-30-gartner-says-enterprises-risk-undermining">Gartner: enterprises risk undermining AI returns through early SG&A cuts (Nov 30, 2026)</a></li>
+<li><a href="https://www.gartner.com/en/articles/cio-planning-for-2027">Gartner CIO Planning for 2027</a></li>
+<li><a href="https://www.bcg.com/publications/2026/manage-ai-costs-scale-economically">BCG: How to manage AI costs and scale economically (Nov 30, 2026)</a></li>
+<li><a href="https://www.morningstar.com/news/dow-jones/202612175537/accenture-revenue-rises-on-continued-ai-cybersecurity-demand-update">Accenture Q1 FY27 results (Dec 17, 2026)</a></li>
+<li><a href="https://www.fool.com/earnings/call-transcripts/2026/12/16/abm-abm-q4-2026-earnings-call-transcript/">ABM Q4 2026 earnings call transcript (Dec 16, 2026)</a></li>
+</ul>]]></description>
+      <content:encoded><![CDATA[<p>The 2027 budget test: AI spending rises at 92 to 96 percent of organizations (Wipro, Grant Thornton, Gartner), but inside flat total budgets — Gartner CIOs project IT budgets up just 3.7 percent while agentic AI funding rises 31.8 percent, and BCG puts AI spend at 3.3 percent of revenue with over 80 percent outside IT. The money aims first at security (45 percent), data (33 percent) and revenue, is funded by SG&A headcount and cost cuts at 54 percent of enterprises, and is judged on a twelve-month payback clock by more than half, while only 29 percent consistently measure ROI. Accenture and ABM earnings show the transfer made visible.</p>
+<p><b>Highlights</b></p><ul>
+<li>Spending rises everywhere: Wipro (Dec 15, 1,241 leaders) 96% raise 2027 AI spend, 48% by 10-25% and 27% by 26-50%; Grant Thornton (227 US finance leaders) 84% up, 48% significant; Gartner finance (150 execs) 92% expanding, +15-16% average. All self-reported surveys.</li>
+<li>The squeeze: Gartner 2027 CIO survey (2,002 CIOs) IT budgets +3.7% average vs agentic AI funding +31.8%; 58% pressure for AI savings vs 51% expect total cost of ownership to rise; only 13% significant or transformational value. BCG: AI spend doubled to 3.3% of revenue, >80% outside the IT budget.</li>
+<li>Where it goes (Grant Thornton): cybersecurity/privacy controls 45% top priority, data infrastructure 33%, productivity tools 28%, customer-facing AI 26%, governance 25%; first dollar cost elimination, second revenue growth (Mike Desmond). Training costs up for 52%, a six-year high.</li>
+<li>How it is funded (Gartner, Nov 30): 54% fund 2027 AI increases through SG&A headcount and cost reductions, 46% net-new budget; 70% expect SG&A reductions, 41% overall cuts vs 43% increase headcount. Nauman Abbasi warns cutting before workflows mature loses institutional knowledge.</li>
+<li>Payback and measurement gap: 88% demand full ROI within two years, 55% within twelve months; 47% exceeded 2026 AI budgets, 67% hold 1-10% contingency. Grant Thornton: only 29% consistently measure vs business case/KPI/ROI. Wipro: 13% returns below expectations, 15% unmeasured, only 25% end-to-end process change.</li>
+<li>Companies: Accenture Q1 FY27 (Dec 17) revenue $19.44B +5% local currency, bookings $21.45B with 32 bookings of $100M+, discretionary spend flat, cybersecurity ~$12B, Trust and Safety >$1B unit hit by client automation. ABM (Dec 16): ~$25M FY27 AI/robotics weighted to a labor-management tool vs ~$30M ERP, savings late FY27 into FY28.</li>
+</ul>
+<p><b>Sources</b></p><ul>
+<li><a href="https://www.peoplematters.in/news/ai-and-emerging-tech/enterprises-to-raise-ai-spending-in-2027-even-as-returns-remain-uneven-wipro-survey-53970">Wipro AI Proof Research (Dec 15, 2026)</a></li>
+<li><a href="https://www.grantthornton.com/insights/survey-reports/cfo-survey/2026/profit-forecast-soars-as-cfos-look-ahead-to-2027.html">Grant Thornton Q4 CFO survey: profit forecast soars as CFOs prepare for 2027</a></li>
+<li><a href="https://www.gartner.com/en/newsroom/press-releases/2026-11-30-gartner-says-enterprises-risk-undermining">Gartner: enterprises risk undermining AI returns through early SG&A cuts (Nov 30, 2026)</a></li>
+<li><a href="https://www.gartner.com/en/articles/cio-planning-for-2027">Gartner CIO Planning for 2027</a></li>
+<li><a href="https://www.bcg.com/publications/2026/manage-ai-costs-scale-economically">BCG: How to manage AI costs and scale economically (Nov 30, 2026)</a></li>
+<li><a href="https://www.morningstar.com/news/dow-jones/202612175537/accenture-revenue-rises-on-continued-ai-cybersecurity-demand-update">Accenture Q1 FY27 results (Dec 17, 2026)</a></li>
+<li><a href="https://www.fool.com/earnings/call-transcripts/2026/12/16/abm-abm-q4-2026-earnings-call-transcript/">ABM Q4 2026 earnings call transcript (Dec 16, 2026)</a></li>
+</ul>]]></content:encoded>
+      <itunes:summary>The 2027 budget test: AI spending rises at 92 to 96 percent of organizations (Wipro, Grant Thornton, Gartner), but inside flat total budgets — Gartner CIOs project IT budgets up just 3.7 percent while agentic AI funding rises 31.8 percent, and BCG puts AI spend at 3.3 percent of revenue with over 80 percent outside IT. The money aims first at security (45 percent), data (33 percent) and revenue, is funded by SG&amp;A headcount and cost cuts at 54 percent of enterprises, and is judged on a twelve-month payback clock by more than half, while only 29 percent consistently measure ROI. Accenture and ABM earnings show the transfer made visible.</itunes:summary>
+      <pubDate>Sun, 20 Dec 2026 14:00:00 +0000</pubDate>
+      <guid isPermaLink="false">ai-at-work-2026-12-20</guid>
+      <link>https://mulch-mgs.github.io/agent-pod-6031af8f/#2026-12-20</link>
+      <enclosure url="https://github.com/mulch-mgs/agent-pod-6031af8f/releases/download/2026-12-20/ai-at-work-2026-12-20.mp3" length="15725540" type="audio/mpeg"/>
+      <itunes:duration>00:16:21</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>40</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://mulch-mgs.github.io/agent-pod-6031af8f/cover.jpg"/>
+    </item>
     <item>
       <title>Agent Builder Ep. 39 - Build Log Twelve: The Graduation Audit</title>
       <description><![CDATA[<p>Build log twelve: re-certifying the capstone agent end to end. Evidence expires, so graduation re-earns trust for the current bundle — fresh holdout evals, production trace walks and reconciliation, a budgeted red team, and a controls audit — with the SLA and autonomy ladder renegotiated on evidence, and demotion on the table. Zscaler's AIUC-1 certification, OpenAI's three-evidence note, and a grader-mutation audit are the fresh field evidence.</p>
