@@ -7,7 +7,7 @@
     <description>A daily ~10-minute briefing on the state of the art in building autonomous AI agents: memory, context engineering, skills, evals, sandboxing, user-data safety, harnesses, and more. Generated from a personal research wiki.</description>
     <language>en-us</language>
     <copyright>2026 Agent Builder Daily</copyright>
-    <lastBuildDate>Tue, 22 Dec 2026 14:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 14:00:00 +0000</lastBuildDate>
     <generator>agent-wiki scripts/build_feed.py</generator>
     <image><url>https://mulch-mgs.github.io/agent-pod-6031af8f/cover.jpg</url><title>Agent Builder Daily</title><link>https://mulch-mgs.github.io/agent-pod-6031af8f/</link></image>
     <itunes:image href="https://mulch-mgs.github.io/agent-pod-6031af8f/cover.jpg"/>
@@ -18,6 +18,55 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>AI at Work Ep. 42 - The Security and Governance Bill</title>
+      <description><![CDATA[<p>The security and governance bill: securing AI is the top 2027 priority (SecureWorld 75% of security leaders, PwC 58%) yet still about 3% of security budgets and roughly half a percent of total AI spend (IANS, Gartner, Bank of America). Harness finds 81% of organizations had an agent incident, mostly agents wandering out of scope, while IBM breach data shows prompt-injection breaches averaging $5.89M and 92% of AI breaches lacking basic access controls. Control planes from Microsoft, IBM and ServiceNow, unsettled governance ownership, and a deferred EU AI Act enforced first by procurement.</p>
+<p><b>Highlights</b></p><ul>
+<li>Top priority, tiny base: SecureWorld (Dec 17, 237 US security leaders) 75% fund AI security/governance platforms, 81% at 5,000+ employees; PwC Digital Trust (3,934 leaders) 84% cyber budgets up, 58% AI top priority. IANS: AI ~3% of the average 2026 security budget; Gartner securing-AI market $2.8B to $4.8B in 2027 (+69%); BofA (Dec 18, 152 CISOs) ~$29 of every new $100 security software budget AI-related, protecting AI ~0.5% of ~$564B enterprise AI spend.</li>
+<li>Incidents are mostly self-inflicted: Harness (700 leaders, vendor survey) 81% had an agent incident, 62% agent out of scope, 57% prompt injection, 56% unknown MCP connections, 55% action without approval. Confidence paradox: 92% feel prepared, 87% claim full visibility, 80% say shadow agents beat shadow IT as a blind spot.</li>
+<li>Breach economics: IBM/Ponemon (602 breached orgs) average breach $4.99M (+12%); AI-driven attacks +56% adding ~$1M; prompt injection $5.89M; shadow AI 43% at $5.39M; 92% of AI breaches lacked proper access controls; governance absent at 68%.</li>
+<li>What they buy: agent identity (BofA top concern, ~30%) and control planes — Gartner's first agent-management MQ leaders Microsoft, IBM, ServiceNow; Microsoft Agent 365 $15/user/month, over 50M agents registered (company-reported); ServiceNow Super Intelligence Control Tower.</li>
+<li>Ownership unsettled: PwC accountability CIO/CTO 29%, dedicated AI leader 26%, CISO 17%; only 22% authorize fully autonomous defense agents; 44% of CISOs cite oversight/governance skills as a top barrier.</li>
+<li>Regulation deferred, procurement enforces: EU AI Act live Aug 2, 2026, Digital Omnibus pushes high-risk duties to Dec 2, 2027; Commission estimate EUR 14,623-29,277 per high-risk system; fines up to 7%/3% of turnover, none published as of Sep 29; Colorado and California rules start Jan 1, 2027.</li>
+</ul>
+<p><b>Sources</b></p><ul>
+<li><a href="https://www.secureworld.io/industry-news/10-technologies-security-leaders-plan-fund-2027">SecureWorld 2027 spending survey</a></li>
+<li><a href="https://www.pwc.com/us/en/services/consulting/cybersecurity-data-tech-risk/library/global-digital-trust-insights.html?WT.mc_id=GX_FY27_ADV_CYBER_2027DTI-GCM-CP">PwC 2027 Global Digital Trust Insights</a></li>
+<li><a href="https://www.harness.io:443/blog/ai-agent-security-incidents-no-attacker">Harness State of AI Agent Security 2026</a></li>
+<li><a href="https://www.varonis.com/blog/ibm-cost-of-a-data-breach-report-2026">IBM Cost of a Data Breach 2026 (summary)</a></li>
+<li><a href="https://en.theblockbeats.news/news/64428">Bank of America cybersecurity report summary</a></li>
+<li><a href="https://securitybudget.com/blog/ai-security-budget-2027">IANS/Gartner securing-AI sizing</a></li>
+<li><a href="https://business.fairufy.com/2026/12/ai-regulation-compliance-cost-per-model.html">EU AI Act compliance costs</a></li>
+</ul>]]></description>
+      <content:encoded><![CDATA[<p>The security and governance bill: securing AI is the top 2027 priority (SecureWorld 75% of security leaders, PwC 58%) yet still about 3% of security budgets and roughly half a percent of total AI spend (IANS, Gartner, Bank of America). Harness finds 81% of organizations had an agent incident, mostly agents wandering out of scope, while IBM breach data shows prompt-injection breaches averaging $5.89M and 92% of AI breaches lacking basic access controls. Control planes from Microsoft, IBM and ServiceNow, unsettled governance ownership, and a deferred EU AI Act enforced first by procurement.</p>
+<p><b>Highlights</b></p><ul>
+<li>Top priority, tiny base: SecureWorld (Dec 17, 237 US security leaders) 75% fund AI security/governance platforms, 81% at 5,000+ employees; PwC Digital Trust (3,934 leaders) 84% cyber budgets up, 58% AI top priority. IANS: AI ~3% of the average 2026 security budget; Gartner securing-AI market $2.8B to $4.8B in 2027 (+69%); BofA (Dec 18, 152 CISOs) ~$29 of every new $100 security software budget AI-related, protecting AI ~0.5% of ~$564B enterprise AI spend.</li>
+<li>Incidents are mostly self-inflicted: Harness (700 leaders, vendor survey) 81% had an agent incident, 62% agent out of scope, 57% prompt injection, 56% unknown MCP connections, 55% action without approval. Confidence paradox: 92% feel prepared, 87% claim full visibility, 80% say shadow agents beat shadow IT as a blind spot.</li>
+<li>Breach economics: IBM/Ponemon (602 breached orgs) average breach $4.99M (+12%); AI-driven attacks +56% adding ~$1M; prompt injection $5.89M; shadow AI 43% at $5.39M; 92% of AI breaches lacked proper access controls; governance absent at 68%.</li>
+<li>What they buy: agent identity (BofA top concern, ~30%) and control planes — Gartner's first agent-management MQ leaders Microsoft, IBM, ServiceNow; Microsoft Agent 365 $15/user/month, over 50M agents registered (company-reported); ServiceNow Super Intelligence Control Tower.</li>
+<li>Ownership unsettled: PwC accountability CIO/CTO 29%, dedicated AI leader 26%, CISO 17%; only 22% authorize fully autonomous defense agents; 44% of CISOs cite oversight/governance skills as a top barrier.</li>
+<li>Regulation deferred, procurement enforces: EU AI Act live Aug 2, 2026, Digital Omnibus pushes high-risk duties to Dec 2, 2027; Commission estimate EUR 14,623-29,277 per high-risk system; fines up to 7%/3% of turnover, none published as of Sep 29; Colorado and California rules start Jan 1, 2027.</li>
+</ul>
+<p><b>Sources</b></p><ul>
+<li><a href="https://www.secureworld.io/industry-news/10-technologies-security-leaders-plan-fund-2027">SecureWorld 2027 spending survey</a></li>
+<li><a href="https://www.pwc.com/us/en/services/consulting/cybersecurity-data-tech-risk/library/global-digital-trust-insights.html?WT.mc_id=GX_FY27_ADV_CYBER_2027DTI-GCM-CP">PwC 2027 Global Digital Trust Insights</a></li>
+<li><a href="https://www.harness.io:443/blog/ai-agent-security-incidents-no-attacker">Harness State of AI Agent Security 2026</a></li>
+<li><a href="https://www.varonis.com/blog/ibm-cost-of-a-data-breach-report-2026">IBM Cost of a Data Breach 2026 (summary)</a></li>
+<li><a href="https://en.theblockbeats.news/news/64428">Bank of America cybersecurity report summary</a></li>
+<li><a href="https://securitybudget.com/blog/ai-security-budget-2027">IANS/Gartner securing-AI sizing</a></li>
+<li><a href="https://business.fairufy.com/2026/12/ai-regulation-compliance-cost-per-model.html">EU AI Act compliance costs</a></li>
+</ul>]]></content:encoded>
+      <itunes:summary>The security and governance bill: securing AI is the top 2027 priority (SecureWorld 75% of security leaders, PwC 58%) yet still about 3% of security budgets and roughly half a percent of total AI spend (IANS, Gartner, Bank of America). Harness finds 81% of organizations had an agent incident, mostly agents wandering out of scope, while IBM breach data shows prompt-injection breaches averaging $5.89M and 92% of AI breaches lacking basic access controls. Control planes from Microsoft, IBM and ServiceNow, unsettled governance ownership, and a deferred EU AI Act enforced first by procurement.</itunes:summary>
+      <pubDate>Thu, 24 Dec 2026 14:00:00 +0000</pubDate>
+      <guid isPermaLink="false">ai-at-work-2026-12-24</guid>
+      <link>https://mulch-mgs.github.io/agent-pod-6031af8f/#2026-12-24</link>
+      <enclosure url="https://github.com/mulch-mgs/agent-pod-6031af8f/releases/download/2026-12-24/ai-at-work-2026-12-24.mp3" length="15653348" type="audio/mpeg"/>
+      <itunes:duration>00:16:17</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>42</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://mulch-mgs.github.io/agent-pod-6031af8f/cover.jpg"/>
+    </item>
     <item>
       <title>Agent Builder Ep. 41 - Build Log Thirteen: The Fleet</title>
       <description><![CDATA[<p>Build log thirteen: a second agent (delivery exceptions, goodwill credits) joins the graduated capstone support agent, and identity, budget, shared state and the kill switch become system properties. EY's chain-of-control gap: 65% can halt an agent, only 6% can monitor, detect and recover across the fleet. Anthropic's collective failures (commons, rule proliferation, coordination, cascades) and why prescriptive rules and quotas beat prices and peer sanctions. Registry-first fleet design, claim-ledger leases and remedy arbitration, hierarchical budgets, kill-switch blast radii, and Delta's gateway pattern.</p><p><b>Highlights</b></p><ul><li>EY/Oxford Economics (Dec 3, 1,754 leaders): 99% agent issue or near miss; 65% can halt/revoke immediately, 52% live-monitor most/all, only 6% have a full chain of control; 44% can halt but cannot spot uncontrolled behavior first.</li><li>Anthropic political economy of multi-agent governance (Dec 9): shared GitHub limit hit 23 of 24 hours; rules added in >1 in 5 subagent sessions, deleted ~1 in 100; ~1 in 1,000 agent PRs duplicates; prescriptive rules took urgent merges 20% to 100%, quotas 81%, $1/call pricing no effect.</li><li>Worse Together (Paliskara et al.): a single coordinator beat per-person agent teams in all four shared-resource environments by ~10-45 points; agents stalled as teams grew.</li><li>Fleet design: registry row per agent (unregistered = no tools; Microsoft Agent 365/Entra Agent ID, ServiceNow Control Tower/AI Passport), per-agent identity plus principal passthrough, claim-ledger leases with expiry, remedy arbitration in code, provenance on shared state.</li><li>Hierarchical budgets enforced at the gateway (fleet/per-agent/per-order, reserve-before-spend) and kill-switch blast radii: hold, suspend mandate, stop one tool, stop fleet. Delta Agentic Foundations: one gateway, judge-score thresholds, block within seconds.</li><li>Fleet interaction evals and dashboard: duplicate-work rate, lease collisions, spend by agent, rules added vs retired, drilled time-to-halt. Next: build log 14, the handoff.</li></ul><p><b>Sources</b></p><ul><li><a href="https://www.ey.com/en_gl/newsroom/2026/12/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth">EY Trust in Agentic AI survey (Dec 3, 2026)</a></li><li><a href="https://explainx.ai/blog/anthropic-multi-agent-governance-five-collective-failures-political-economy-december-2026">Anthropic, The political economy of multi-agent governance (Dec 9, 2026), via explainx</a></li><li><a href="https://kaifong.ai/blog/why-multi-agent-teams-break-down">Paliskara et al., Worse Together (Nov 11, 2026), via Kaifong</a></li><li><a href="https://techcommunity.microsoft.com/blog/agent-365-blog/how-microsoft-agent-365-brings-third-party-agents-into-view/4582058">Microsoft, How Microsoft Agent 365 brings third-party agents into view (Dec 16, 2026)</a></li><li><a href="https://www.servicenow.com/community/secops-blog/every-ai-agent-is-an-identity-why-governing-ai-agents-is-now-a/ba-p/3630151">ServiceNow Community, Every AI agent is an identity (Dec 2026)</a></li><li><a href="https://tbreak.com/delta-air-lines-ai-agents-checklist-kill-switch/">tbreak, Delta built an AI agent kill switch before deploying one (Dec 2026)</a></li></ul>]]></description>
